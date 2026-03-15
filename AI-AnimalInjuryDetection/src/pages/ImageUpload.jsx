@@ -14,6 +14,8 @@ export default function ImageUpload() {
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState(null);
   const [error, setError] = useState("");
+  const [locationInfo, setLocationInfo] = useState(null);
+  const [locationStatus, setLocationStatus] = useState("Requesting location permission...");
 
   useEffect(() => {
     if (!file) return undefined;
@@ -28,6 +30,92 @@ export default function ImageUpload() {
       window.initResultMap();
     }
   }, [result]);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    const setLocated = (lat, lng, accuracy, source, label = "") => {
+      if (cancelled) return;
+      setLocationInfo({
+        latitude: lat,
+        longitude: lng,
+        location_accuracy: accuracy,
+        location_source: source,
+        location_label: label,
+      });
+      const accuracyText = accuracy ? ` ±${Math.round(accuracy)}m` : "";
+      setLocationStatus(`Using ${source === "ip_fallback" ? "IP" : "device"} location${accuracyText}`);
+    };
+
+    const fetchIpFallback = async () => {
+      try {
+        const res = await fetch("https://ipapi.co/json/");
+        if (!res.ok) throw new Error("ip lookup failed");
+        const data = await res.json();
+        const lat = Number(data?.latitude);
+        const lng = Number(data?.longitude);
+        if (Number.isFinite(lat) && Number.isFinite(lng)) {
+          const labelParts = [data?.city, data?.region, data?.country_name].filter(Boolean);
+          setLocated(lat, lng, 50_000, "ip_fallback", labelParts.join(", "));
+          return true;
+        }
+      } catch (_) {
+        /* ignore */
+      }
+      return false;
+    };
+
+    const requestGeo = () => {
+      if (typeof navigator === "undefined") {
+        setLocationStatus("Browser geolocation unavailable.");
+        fetchIpFallback();
+        return;
+      }
+
+      if (!navigator.geolocation) {
+        setLocationStatus("Geolocation not supported; using IP lookup...");
+        fetchIpFallback();
+        return;
+      }
+
+      setLocationStatus("Requesting location...");
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          setLocated(pos?.coords?.latitude, pos?.coords?.longitude, pos?.coords?.accuracy, "browser_gps");
+        },
+        async (err) => {
+          const msg =
+            err?.code === 1
+              ? "Permission denied"
+              : err?.code === 2
+                ? "Location unavailable"
+                : "Location timeout";
+
+          const insecure =
+            typeof window !== "undefined" &&
+            window.isSecureContext === false &&
+            !/^https?:\/\/(localhost|127\.0\.0\.1)/.test(window.location.href);
+
+          if (insecure) {
+            setLocationStatus(`${msg}; using IP (open via HTTPS for precise GPS).`);
+            const ok = await fetchIpFallback();
+            if (ok) return;
+          } else {
+            const ok = await fetchIpFallback();
+            if (ok) return;
+          }
+
+          setLocationStatus(`${msg}. Location will be missing from alerts.`);
+        },
+        { enableHighAccuracy: true, timeout: 10_000, maximumAge: 30_000 },
+      );
+    };
+
+    requestGeo();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const alertsAll = useMemo(() => (Array.isArray(result?.alerts) ? result.alerts : []), [result]);
 
@@ -53,7 +141,7 @@ export default function ImageUpload() {
     setResult(null);
     setLoading(true);
     try {
-      const data = await uploadImage(file);
+      const data = await uploadImage(file, locationInfo || {});
       if (data?.error) setError(data.error);
       else {
         setResult(data);
@@ -221,6 +309,12 @@ export default function ImageUpload() {
                     </button>
                   </div>
                   <div className="p-4">
+                    <div className="text-xs text-slate-500 mb-2">
+                      {locationStatus}
+                      {locationInfo?.latitude && locationInfo?.longitude
+                        ? ` • ${locationInfo.latitude.toFixed(5)}, ${locationInfo.longitude.toFixed(5)}`
+                        : ""}
+                    </div>
                     <div id="result-map" className="w-full h-[220px] bg-slate-100 rounded-2xl" />
                     <div className="mt-2 text-sm text-slate-500" id="result-map-status">
                       Waiting for location permission...

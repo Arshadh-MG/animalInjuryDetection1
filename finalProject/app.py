@@ -215,10 +215,12 @@ def image_upload():
             file.save(filepath)
             
             logger.info(f"Image uploaded: {saved_filename}")
+
+            location = _extract_location_from_request(request) or _geolocate_ip(request)
             
             # Process image
             try:
-                result = process_image(filepath, unique_id, saved_filename)
+                result = process_image(filepath, unique_id, saved_filename, location)
                 return jsonify(result)
             except Exception as e:
                 logger.error(f"Error processing image: {e}")
@@ -227,7 +229,60 @@ def image_upload():
     return render_template('image_upload.html')
 
 
-def process_image(image_path, unique_id, saved_filename=None):
+def _extract_location_from_request(req):
+    """Extract optional lat/lng metadata from the incoming request."""
+    def _to_float(val):
+        try:
+            return float(val)
+        except (TypeError, ValueError):
+            return None
+
+    lat = _to_float(req.form.get('latitude'))
+    lng = _to_float(req.form.get('longitude'))
+    accuracy = _to_float(req.form.get('location_accuracy'))
+    source = (req.form.get('location_source') or '').strip() or None
+    label = (req.form.get('location_label') or '').strip() or None
+
+    if lat is None or lng is None:
+        return None
+
+    return {
+        'latitude': lat,
+        'longitude': lng,
+        'location_accuracy': accuracy,
+        'location_source': source,
+        'location_label': label
+    }
+
+
+def _geolocate_ip(req):
+    """Best-effort IP-based geolocation when client location isn't provided."""
+    try:
+        ip = (req.headers.get('X-Forwarded-For') or req.remote_addr or '').split(',')[0].strip()
+        if not ip:
+            return None
+        resp = requests.get(f"https://ipapi.co/{ip}/json/", timeout=3)
+        if resp.status_code != 200:
+            return None
+        data = resp.json()
+        lat = data.get('latitude')
+        lng = data.get('longitude')
+        if lat is None or lng is None:
+            return None
+        label_parts = [data.get('city'), data.get('region'), data.get('country_name')]
+        return {
+            'latitude': float(lat),
+            'longitude': float(lng),
+            'location_accuracy': 50000,  # IP-based, coarse
+            'location_source': 'ip_server',
+            'location_label': ', '.join([p for p in label_parts if p]),
+        }
+    except Exception as e:
+        logger.warning(f"IP geolocation failed: {e}")
+        return None
+
+
+def process_image(image_path, unique_id, saved_filename=None, location=None):
     """Process uploaded image for wildlife injury detection"""
     logger.info(f"Processing image: {image_path}")
 
@@ -253,6 +308,8 @@ def process_image(image_path, unique_id, saved_filename=None):
     uploaded_filename = saved_filename or os.path.basename(image_path)
     evidence_url = f"/static/uploads/{uploaded_filename}"
 
+    loc = location or {}
+
     results = {
         'image_id': unique_id,
         'detections': [],
@@ -260,7 +317,8 @@ def process_image(image_path, unique_id, saved_filename=None):
         'annotated_image_data_url': None,
         'alerts': [],
         'uploaded_image': uploaded_filename,
-        'uploaded_image_url': evidence_url
+        'uploaded_image_url': evidence_url,
+        'location': loc or None
     }
     
     img_h, img_w = image.shape[:2]
@@ -291,6 +349,11 @@ def process_image(image_path, unique_id, saved_filename=None):
             injury_probability=injury_probability,
             bbox=synthetic_bbox,
             evidence_path=evidence_url,
+            latitude=loc.get('latitude'),
+            longitude=loc.get('longitude'),
+            location_accuracy=loc.get('location_accuracy'),
+            location_source=loc.get('location_source'),
+            location_label=loc.get('location_label'),
         )
         if alert:
             results['alerts'].append(alert)
@@ -332,7 +395,12 @@ def process_image(image_path, unique_id, saved_filename=None):
             yolo_confidence=detection['confidence'],
             injury_probability=injury_result['injury_probability'],
             bbox=detection['bbox'],
-            evidence_path=evidence_url
+            evidence_path=evidence_url,
+            latitude=loc.get('latitude'),
+            longitude=loc.get('longitude'),
+            location_accuracy=loc.get('location_accuracy'),
+            location_source=loc.get('location_source'),
+            location_label=loc.get('location_label'),
         )
         if alert:
             results['alerts'].append(alert)

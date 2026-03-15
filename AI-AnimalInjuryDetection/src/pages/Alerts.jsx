@@ -233,6 +233,16 @@ export default function Alerts() {
                   const injuryProb = typeof alert?.injury_probability === "number" ? alert.injury_probability : 0;
                   const yoloConf = typeof alert?.yolo_confidence === "number" ? alert.yolo_confidence : 0;
                   const bbox = Array.isArray(alert?.bounding_box) ? alert.bounding_box : [];
+                  const hasLocation =
+                    typeof alert?.latitude === "number" &&
+                    Number.isFinite(alert.latitude) &&
+                    typeof alert?.longitude === "number" &&
+                    Number.isFinite(alert.longitude);
+                  const locationText = hasLocation
+                    ? `Lat ${alert.latitude.toFixed(5)}, Lng ${alert.longitude.toFixed(5)}${
+                        alert?.location_accuracy ? ` (±${Math.round(alert.location_accuracy)}m)` : ""
+                      }`
+                    : "Not provided";
 
                   return (
                     <div
@@ -257,6 +267,11 @@ export default function Alerts() {
                             </p>
                             <p>
                               <strong>Camera ID:</strong> {alert?.camera_id}
+                            </p>
+                            <p>
+                              <strong>Location:</strong> {locationText}
+                              {alert?.location_label ? ` — ${alert.location_label}` : ""}
+                              {alert?.location_source ? ` (${alert.location_source})` : ""}
                             </p>
                             <p>
                               <strong>Timestamp:</strong> {alert?.timestamp}

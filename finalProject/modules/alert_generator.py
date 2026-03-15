@@ -74,8 +74,21 @@ class AlertGenerator:
         """Update recent alert timestamp for camera"""
         self.recent_alerts[camera_id] = datetime.datetime.now()
     
-    def generate_alert(self, input_mode, camera_id, animal_class, yolo_confidence, 
-                       injury_probability, bbox, evidence_path=None):
+    def generate_alert(
+        self,
+        input_mode,
+        camera_id,
+        animal_class,
+        yolo_confidence,
+        injury_probability,
+        bbox,
+        evidence_path=None,
+        latitude=None,
+        longitude=None,
+        location_accuracy=None,
+        location_source=None,
+        location_label=None,
+    ):
         """
         Generate structured alert for wildlife injury
         
@@ -111,6 +124,25 @@ class AlertGenerator:
             "severity": self._calculate_severity(injury_probability),
             "status": "active"
         }
+
+        # Optional geo metadata
+        try:
+            if latitude is not None and longitude is not None:
+                alert["latitude"] = float(latitude)
+                alert["longitude"] = float(longitude)
+        except (TypeError, ValueError):
+            pass
+
+        try:
+            if location_accuracy is not None:
+                alert["location_accuracy"] = float(location_accuracy)
+        except (TypeError, ValueError):
+            pass
+
+        if location_source:
+            alert["location_source"] = location_source
+        if location_label:
+            alert["location_label"] = location_label
         
         # Add to alerts list
         self.alerts.append(alert)
@@ -133,11 +165,11 @@ class AlertGenerator:
     
     def _calculate_severity(self, injury_probability):
         """Calculate alert severity based on injury probability"""
-        if injury_probability >= 0.90:
+        if injury_probability >= 0.70:
             return "critical"
-        elif injury_probability >= 0.80:
+        elif injury_probability >= 0.50:
             return "high"
-        elif injury_probability >= 0.75:
+        elif injury_probability >= 0.25:
             return "medium"
         else:
             return "low"
@@ -167,7 +199,10 @@ class AlertGenerator:
                 f.write(f"[{alert['timestamp']}] {alert['alert_type']} - ")
                 f.write(f"Animal: {alert['animal_class']}, ")
                 f.write(f"Injury Prob: {alert['injury_probability']:.2f}, ")
-                f.write(f"Mode: {alert['input_mode']}\n")
+                f.write(f"Mode: {alert['input_mode']}")
+                if 'latitude' in alert and 'longitude' in alert:
+                    f.write(f", Location: ({alert['latitude']:.5f}, {alert['longitude']:.5f})")
+                f.write("\n")
         except Exception as e:
             print(f"Error logging alert: {e}")
     

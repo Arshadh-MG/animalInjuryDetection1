@@ -13,3 +13,106 @@
 [2026-03-12 00:04:57] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.90, Mode: image
 [2026-03-12 00:05:11] Possible Wildlife Injury - Animal: zebra, Injury Prob: 0.20, Mode: image
 [2026-03-12 00:08:03] Possible Wildlife Injury - Animal: person, Injury Prob: 0.00, Mode: image
+[2026-03-12 00:38:21] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.75, Mode: image
+[2026-03-13 16:14:42] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.15, Mode: image
+[2026-03-13 16:14:48] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.75, Mode: image
+[2026-03-13 16:15:03] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.20, Mode: image
+[2026-03-13 16:15:14] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.90, Mode: image
+[2026-03-13 16:15:35] Possible Wildlife Injury - Animal: zebra, Injury Prob: 0.20, Mode: image
+[2026-03-13 16:16:43] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.75, Mode: image
+[2026-03-13 16:17:21] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.20, Mode: image
+[2026-03-13 16:18:19] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.95, Mode: image
+[2026-03-13 16:18:47] Possible Wildlife Injury - Animal: person, Injury Prob: 1.00, Mode: image
+[2026-03-13 16:20:33] Possible Wildlife Injury - Animal: person, Injury Prob: 0.75, Mode: image
+[2026-03-13 16:22:53] Possible Wildlife Injury - Animal: elephant, Injury Prob: 1.00, Mode: image
+[2026-03-13 16:23:17] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.90, Mode: image
+[2026-03-13 16:23:32] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image
+[2026-03-13 16:24:22] Possible Wildlife Injury - Animal: person, Injury Prob: 1.00, Mode: image
+[2026-03-13 16:24:51] Possible Wildlife Injury - Animal: person, Injury Prob: 1.00, Mode: image
+[2026-03-13 16:25:56] Possible Wildlife Injury - Animal: person, Injury Prob: 1.00, Mode: image
+[2026-03-13 16:28:38] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image
+[2026-03-13 16:28:54] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.20, Mode: image
+[2026-03-13 16:29:18] Possible Wildlife Injury - Animal: baseball bat, Injury Prob: 1.00, Mode: image
+[2026-03-13 16:30:02] Possible Wildlife Injury - Animal: bird, Injury Prob: 1.00, Mode: image
+[2026-03-13 16:30:47] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image
+[2026-03-13 16:31:52] Possible Wildlife Injury - Animal: person, Injury Prob: 0.95, Mode: image
+[2026-03-13 16:32:13] Possible Wildlife Injury - Animal: cow, Injury Prob: 1.00, Mode: image
+[2026-03-13 17:55:17] Possible Wildlife Injury - Animal: sheep, Injury Prob: 0.20, Mode: image
+[2026-03-13 17:56:51] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.75, Mode: image
+[2026-03-13 17:57:16] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image
+[2026-03-13 17:57:39] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.15, Mode: image
+[2026-03-13 17:57:59] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.75, Mode: image
+[2026-03-13 17:58:28] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image
+[2026-03-13 18:10:48] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.20, Mode: image
+[2026-03-13 18:11:06] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image
+[2026-03-13 18:11:25] Possible Wildlife Injury - Animal: sheep, Injury Prob: 0.00, Mode: image
+[2026-03-13 18:12:25] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.00, Mode: image
+[2026-03-13 18:13:10] Possible Wildlife Injury - Animal: person, Injury Prob: 0.45, Mode: image
+[2026-03-13 18:15:12] Possible Wildlife Injury - Animal: person, Injury Prob: 0.75, Mode: image
+[2026-03-13 18:19:50] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.90, Mode: image
+[2026-03-13 18:20:34] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.20, Mode: image
+[2026-03-13 18:20:52] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.90, Mode: image
+[2026-03-13 18:25:06] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.20, Mode: image
+[2026-03-13 18:26:18] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image
+[2026-03-13 18:27:55] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.20, Mode: image
+[2026-03-13 18:30:54] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.20, Mode: image
+[2026-03-13 18:31:59] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.20, Mode: image
+[2026-03-13 18:33:35] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image
+[2026-03-13 18:33:54] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.20, Mode: image
+[2026-03-13 18:35:51] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.95, Mode: image, Location: (37.56820, 126.99770)
+[2026-03-13 18:36:20] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.20, Mode: image, Location: (37.56820, 126.99770)
+[2026-03-13 18:36:35] Possible Wildlife Injury - Animal: zebra, Injury Prob: 0.20, Mode: image, Location: (37.56820, 126.99770)
+[2026-03-13 18:36:47] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.95, Mode: image, Location: (37.56820, 126.99770)
+[2026-03-13 18:40:46] Possible Wildlife Injury - Animal: person, Injury Prob: 0.45, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:05:11] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.90, Mode: image, Location: (13.08950, 80.27390)
+[2026-03-13 19:05:48] Possible Wildlife Injury - Animal: dog, Injury Prob: 1.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:06:11] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:06:29] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:06:43] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:06:53] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.15, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:07:03] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:07:15] Possible Wildlife Injury - Animal: giraffe, Injury Prob: 0.30, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:10:51] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.95, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:12:05] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.35, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:12:45] Possible Wildlife Injury - Animal: cow, Injury Prob: 0.20, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:14:55] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.15, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:17:24] Possible Wildlife Injury - Animal: horse, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:17:50] Possible Wildlife Injury - Animal: horse, Injury Prob: 1.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:18:22] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.35, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:18:36] Possible Wildlife Injury - Animal: horse, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:19:39] Possible Wildlife Injury - Animal: horse, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:20:09] Possible Wildlife Injury - Animal: horse, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:20:37] Possible Wildlife Injury - Animal: horse, Injury Prob: 0.35, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:22:49] Possible Wildlife Injury - Animal: horse, Injury Prob: 1.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:23:01] Possible Wildlife Injury - Animal: horse, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:23:58] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:24:29] Possible Wildlife Injury - Animal: bear, Injury Prob: 0.95, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:26:07] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.50, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:26:16] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:27:37] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:28:04] Possible Wildlife Injury - Animal: unknown, Injury Prob: 0.90, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:28:35] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:29:26] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.35, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:30:04] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:32:29] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:32:46] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.90, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:33:18] Possible Wildlife Injury - Animal: horse, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:36:14] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.15, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:36:45] Possible Wildlife Injury - Animal: zebra, Injury Prob: 1.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:39:08] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.35, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:39:30] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.35, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:39:49] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.30, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:39:59] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:40:52] Possible Wildlife Injury - Animal: cow, Injury Prob: 1.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:44:39] Possible Wildlife Injury - Animal: person, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:45:44] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:48:09] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:49:17] Possible Wildlife Injury - Animal: giraffe, Injury Prob: 0.95, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:49:38] Possible Wildlife Injury - Animal: dog, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:49:55] Possible Wildlife Injury - Animal: person, Injury Prob: 0.75, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:50:07] Possible Wildlife Injury - Animal: elephant, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70677)
+[2026-03-13 19:50:51] Possible Wildlife Injury - Animal: giraffe, Injury Prob: 0.30, Mode: image, Location: (8.69549, 77.70678)
+[2026-03-15 23:53:56] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.20, Mode: image, Location: (8.69529, 77.70683)
+[2026-03-15 23:54:09] Possible Wildlife Injury - Animal: cat, Injury Prob: 0.15, Mode: image, Location: (8.69529, 77.70683)
+[2026-03-15 23:54:19] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.75, Mode: image, Location: (8.69529, 77.70683)
+[2026-03-15 23:55:58] Possible Wildlife Injury - Animal: bird, Injury Prob: 0.00, Mode: image, Location: (8.69549, 77.70679)

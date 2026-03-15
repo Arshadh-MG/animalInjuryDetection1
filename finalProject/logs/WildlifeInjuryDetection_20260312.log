@@ -25,3 +25,36 @@
 2026-03-12 00:08:02 - WildlifeInjuryDetection - INFO - Image uploaded: WhatsApp_Image_2026-02-02_at_11.57.06_PM_1_0679eed1-0e51-4db0-b8aa-dfa649f92263.jpeg
 2026-03-12 00:08:02 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\WhatsApp_Image_2026-02-02_at_11.57.06_PM_1_0679eed1-0e51-4db0-b8aa-dfa649f92263.jpeg
 2026-03-12 00:08:02 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [140, 74, 837, 772], 'confidence': 0.9197503328323364, 'class_id': 0, 'class_name': 'person', 'raw_class_name': 'person'}]
+2026-03-12 00:38:20 - WildlifeInjuryDetection - INFO - Image uploaded: maxresdefault_601820ab-a7fa-4463-b04c-7c25dc586cb4.jpg
+2026-03-12 00:38:20 - WildlifeInjuryDetection - INFO - Processing image: c:\Users\arsath\Documents\animal-detection - Copy\finalProject\static\uploads\maxresdefault_601820ab-a7fa-4463-b04c-7c25dc586cb4.jpg
+2026-03-12 00:38:21 - WildlifeInjuryDetection - INFO - YOLOv8 detections: [{'bbox': [135, 2, 1270, 716], 'confidence': 0.7769691348075867, 'class_id': 16, 'class_name': 'dog', 'raw_class_name': 'dog'}]
+2026-03-12 00:38:21 - WildlifeInjuryDetection - WARNING - Injury detected! Probability: 0.75
+2026-03-12 00:41:39 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 00:41:39 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 00:41:39 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 00:45:58 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 00:45:58 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 00:45:58 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 01:03:11 - WildlifeInjuryDetection - INFO - Alert deleted: 593c5786-02ce-45df-95d9-80fd1db592d7
+2026-03-12 01:03:14 - WildlifeInjuryDetection - INFO - Alert deleted: 1f10f6b4-fe2d-4db4-ad22-00156c69c8d1
+2026-03-12 01:04:55 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 01:04:55 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 01:04:55 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 01:08:12 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 01:08:12 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 01:08:12 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 01:08:43 - WildlifeInjuryDetection - INFO - Alert recovered: 55541940-ff70-44b7-8e7d-39d0d7e327c6
+2026-03-12 01:08:50 - WildlifeInjuryDetection - INFO - Alert recovered: aa395494-6277-475b-9b8d-921402dfed68
+2026-03-12 01:11:57 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 01:11:57 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 01:11:57 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...
+2026-03-12 01:13:36 - WildlifeInjuryDetection - INFO - Alert recovered: aa395494-6277-475b-9b8d-921402dfed68
+2026-03-12 01:13:49 - WildlifeInjuryDetection - INFO - Alert recovered: aa395494-6277-475b-9b8d-921402dfed68
+2026-03-12 01:14:17 - WildlifeInjuryDetection - INFO - Alert recovered: aa395494-6277-475b-9b8d-921402dfed68
+2026-03-12 01:14:20 - WildlifeInjuryDetection - INFO - Alert recovered: aa395494-6277-475b-9b8d-921402dfed68
+2026-03-12 01:14:31 - WildlifeInjuryDetection - INFO - Alert recovered: 38f397d5-4f53-4961-b3c7-4af109bda696
+2026-03-12 01:14:38 - WildlifeInjuryDetection - INFO - Alert recovered: cc91644a-0904-4f66-a6b3-6d8d6970f495
+2026-03-12 01:14:45 - WildlifeInjuryDetection - INFO - Alert recovered: bd1cc1f7-7c0b-4bfe-b1be-3a43ce2a70a0
+2026-03-12 01:16:14 - WildlifeInjuryDetection - INFO - YOLOv8 detector initialized successfully
+2026-03-12 01:16:14 - WildlifeInjuryDetection - INFO - SlowFast analyzer initialized successfully
+2026-03-12 01:16:14 - WildlifeInjuryDetection - INFO - Starting Wildlife Injury Detection System...

@@ -142,11 +142,11 @@ class AlertGenerator:
     
     def _calculate_severity(self, injury_probability):
         """Calculate alert severity based on injury probability"""
-        if injury_probability >= 0.90:
+        if injury_probability >= 0.70:
             return "critical"
-        elif injury_probability >= 0.80:
+        elif injury_probability >= 0.50:
             return "high"
-        elif injury_probability >= 0.75:
+        elif injury_probability >= 0.25:
             return "medium"
         else:
             return "low"

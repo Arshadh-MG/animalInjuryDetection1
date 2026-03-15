@@ -1,43 +1,5 @@
 [
   {
-    "alert_id": "593c5786-02ce-45df-95d9-80fd1db592d7",
-    "alert_type": "Possible Wildlife Injury",
-    "input_mode": "image",
-    "camera_id": "2e6223ee-6c7e-4de5-ba13-4cc5a226208b",
-    "timestamp": "2026-03-11 21:39:22",
-    "animal_class": "giraffe",
-    "yolo_confidence": 0.8526,
-    "injury_probability": 0.45,
-    "bounding_box": [
-      497,
-      10,
-      1406,
-      859
-    ],
-    "evidence_path": "/static/uploads/graffie_2e6223ee-6c7e-4de5-ba13-4cc5a226208b.jpg",
-    "severity": "low",
-    "status": "active"
-  },
-  {
-    "alert_id": "1f10f6b4-fe2d-4db4-ad22-00156c69c8d1",
-    "alert_type": "Possible Wildlife Injury",
-    "input_mode": "image",
-    "camera_id": "69d03abb-057d-4c80-ba6c-ad0ecbe6e774",
-    "timestamp": "2026-03-11 21:40:08",
-    "animal_class": "cow",
-    "yolo_confidence": 0.453,
-    "injury_probability": 0.6,
-    "bounding_box": [
-      99,
-      3,
-      1022,
-      663
-    ],
-    "evidence_path": "/static/uploads/28317_69d03abb-057d-4c80-ba6c-ad0ecbe6e774.jpg",
-    "severity": "low",
-    "status": "active"
-  },
-  {
     "alert_id": "85479c6f-5b6c-4c44-8dd9-73cde554b279",
     "alert_type": "Possible Wildlife Injury",
     "input_mode": "image",
@@ -53,25 +15,6 @@
       421
     ],
     "evidence_path": "/static/uploads/zebra_da193bdc-1e6b-44fe-968b-d7366fd2fe38.jpg",
-    "severity": "low",
-    "status": "active"
-  },
-  {
-    "alert_id": "c651684c-c832-43a2-9c3e-a4b9caf06c7f",
-    "alert_type": "Possible Wildlife Injury",
-    "input_mode": "image",
-    "camera_id": "906b88f6-e93a-4ba4-9b07-4ab5a10ccc91",
-    "timestamp": "2026-03-11 21:41:15",
-    "animal_class": "bed",
-    "yolo_confidence": 0.3729,
-    "injury_probability": 0.15,
-    "bounding_box": [
-      0,
-      0,
-      1199,
-      785
-    ],
-    "evidence_path": "/static/uploads/few_906b88f6-e93a-4ba4-9b07-4ab5a10ccc91.jpg",
     "severity": "low",
     "status": "active"
   },
@@ -111,7 +54,8 @@
     ],
     "evidence_path": "/static/uploads/zebra_9cd2bac5-8b85-482b-9571-0dac18a8dc5b.jpg",
     "severity": "low",
-    "status": "active"
+    "status": "recovered",
+    "recovered_at": "2026-03-12 01:14:45"
   },
   {
     "alert_id": "cc91644a-0904-4f66-a6b3-6d8d6970f495",
@@ -130,7 +74,8 @@
     ],
     "evidence_path": "/static/uploads/maxresdefault_45c8e3de-bbcc-4f21-b3e6-19ca290110ad.jpg",
     "severity": "low",
-    "status": "active"
+    "status": "recovered",
+    "recovered_at": "2026-03-12 01:14:38"
   },
   {
     "alert_id": "ffe25dd6-8c41-438a-b85c-5e336b482235",
@@ -152,106 +97,57 @@
     "status": "active"
   },
   {
-    "alert_id": "0c5c176a-ce7b-4daf-9a7e-58470a7dabd2",
+    "alert_id": "2611bb0f-fd0b-4fe8-9f25-ea2869c4c7ac",
     "alert_type": "Possible Wildlife Injury",
     "input_mode": "image",
-    "camera_id": "e79245ad-5a6e-464e-b982-d987901ac2dc",
-    "timestamp": "2026-03-11 22:48:54",
-    "animal_class": "dog",
-    "yolo_confidence": 0.9223,
-    "injury_probability": 0.25,
-    "bounding_box": [
-      678,
-      86,
-      1199,
-      712
-    ],
-    "evidence_path": "/static/uploads/052219-kgo-wag-injured-dog-split-img_e79245ad-5a6e-464e-b982-d987901ac2dc.jpg",
-    "severity": "low",
-    "status": "active"
-  },
-  {
-    "alert_id": "eadef30a-c21c-48b5-9082-3877113d36d7",
-    "alert_type": "Possible Wildlife Injury",
-    "input_mode": "image",
-    "camera_id": "7fb8b486-6157-446e-8c24-b4c6f147e0e1",
-    "timestamp": "2026-03-11 23:58:48",
-    "animal_class": "dog",
-    "yolo_confidence": 0.777,
-    "injury_probability": 0.0,
-    "bounding_box": [
-      135,
-      2,
-      1270,
-      716
-    ],
-    "evidence_path": "/static/uploads/maxresdefault_7fb8b486-6157-446e-8c24-b4c6f147e0e1.jpg",
-    "severity": "low",
-    "status": "active"
-  },
-  {
-    "alert_id": "37a97d7c-188d-4bd9-90dd-591a875ff40b",
-    "alert_type": "Possible Wildlife Injury",
-    "input_mode": "image",
-    "camera_id": "98594d26-b373-48b6-98eb-e0d47ed96f22",
-    "timestamp": "2026-03-12 00:04:19",
-    "animal_class": "dog",
-    "yolo_confidence": 0.777,
-    "injury_probability": 0.75,
-    "bounding_box": [
-      135,
-      2,
-      1270,
-      716
-    ],
-    "evidence_path": "/static/uploads/maxresdefault_98594d26-b373-48b6-98eb-e0d47ed96f22.jpg",
-    "severity": "medium",
-    "status": "active"
-  },
-  {
-    "alert_id": "55541940-ff70-44b7-8e7d-39d0d7e327c6",
-    "alert_type": "Possible Wildlife Injury",
-    "input_mode": "image",
-    "camera_id": "775124c4-ae7f-4a23-8af4-89a48b5e6099",
-    "timestamp": "2026-03-12 00:04:34",
-    "animal_class": "dog",
-    "yolo_confidence": 0.777,
-    "injury_probability": 0.75,
-    "bounding_box": [
-      135,
-      2,
-      1270,
-      716
-    ],
-    "evidence_path": "/static/uploads/maxresdefault_775124c4-ae7f-4a23-8af4-89a48b5e6099.jpg",
-    "severity": "medium",
-    "status": "active"
-  },
-  {
-    "alert_id": "ecdea005-f284-4a4f-8168-018fe6346c62",
-    "alert_type": "Possible Wildlife Injury",
-    "input_mode": "image",
-    "camera_id": "dcdc014c-3603-4b73-a059-e32f141ceed2",
-    "timestamp": "2026-03-12 00:04:57",
+    "camera_id": "ad90ba2f-1ef8-4ca2-adf9-2587dc55dd7e",
+    "timestamp": "2026-03-13 18:35:51",
     "animal_class": "bear",
-    "yolo_confidence": 0.812,
-    "injury_probability": 0.9,
+    "yolo_confidence": 0.8218,
+    "injury_probability": 0.95,
     "bounding_box": [
-      118,
-      77,
-      440,
-      416
+      430,
+      278,
+      1301,
+      993
     ],
-    "evidence_path": "/static/uploads/sddefault_dcdc014c-3603-4b73-a059-e32f141ceed2.jpg",
+    "evidence_path": "/static/uploads/stock-photo-brown-bear-in-forest-after-kill-with-blood-in-mouth-165765449_ad90ba2f-1ef8-4ca2-adf9-2587dc55dd7e.jpg",
     "severity": "critical",
-    "status": "active"
+    "status": "active",
+    "latitude": 37.5682,
+    "longitude": 126.9977,
+    "location_accuracy": 10000.0,
+    "location_source": "browser_gps"
   },
   {
-    "alert_id": "38f397d5-4f53-4961-b3c7-4af109bda696",
+    "alert_id": "20b2e860-06f4-4625-a051-8809ac632602",
     "alert_type": "Possible Wildlife Injury",
     "input_mode": "image",
-    "camera_id": "b64db4e8-b7b4-4304-ac9e-075d9bbf2b15",
-    "timestamp": "2026-03-12 00:05:11",
+    "camera_id": "deebb3a1-17fe-4394-97ee-35c2841c14f1",
+    "timestamp": "2026-03-13 18:36:20",
+    "animal_class": "cow",
+    "yolo_confidence": 0.8997,
+    "injury_probability": 0.2,
+    "bounding_box": [
+      242,
+      98,
+      1085,
+      662
+    ],
+    "evidence_path": "/static/uploads/Cow_female_black_white_deebb3a1-17fe-4394-97ee-35c2841c14f1.jpg",
+    "severity": "low",
+    "status": "active",
+    "latitude": 37.5682,
+    "longitude": 126.9977,
+    "location_accuracy": 10000.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "128a4c4c-18b3-4a6b-909f-2606f2793b30",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "7d6b159e-6b76-48f6-b788-0b892455d45e",
+    "timestamp": "2026-03-13 18:36:35",
     "animal_class": "zebra",
     "yolo_confidence": 0.9097,
     "injury_probability": 0.2,
@@ -261,27 +157,357 @@
       617,
       421
     ],
-    "evidence_path": "/static/uploads/zebra_b64db4e8-b7b4-4304-ac9e-075d9bbf2b15.jpg",
+    "evidence_path": "/static/uploads/zebra_7d6b159e-6b76-48f6-b788-0b892455d45e.jpg",
     "severity": "low",
-    "status": "active"
+    "status": "active",
+    "latitude": 37.5682,
+    "longitude": 126.9977,
+    "location_accuracy": 10000.0,
+    "location_source": "browser_gps"
   },
   {
-    "alert_id": "d3aaa0e3-4aa8-434a-99bf-efcc442a13b0",
+    "alert_id": "52cbf5e4-4076-48ef-b60b-8931a68b2c7d",
     "alert_type": "Possible Wildlife Injury",
     "input_mode": "image",
-    "camera_id": "0679eed1-0e51-4db0-b8aa-dfa649f92263",
-    "timestamp": "2026-03-12 00:08:03",
+    "camera_id": "5b80e996-b9c3-4848-a9e0-00c9893e4f63",
+    "timestamp": "2026-03-13 18:36:47",
+    "animal_class": "bear",
+    "yolo_confidence": 0.8218,
+    "injury_probability": 0.95,
+    "bounding_box": [
+      430,
+      278,
+      1301,
+      993
+    ],
+    "evidence_path": "/static/uploads/stock-photo-brown-bear-in-forest-after-kill-with-blood-in-mouth-165765449_5b80e996-b9c3-4848-a9e0-00c9893e4f63.jpg",
+    "severity": "critical",
+    "status": "active",
+    "latitude": 37.5682,
+    "longitude": 126.9977,
+    "location_accuracy": 10000.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "121415df-da6d-4395-8b1f-1dcac4fc1511",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "0675adc2-efcb-4f15-bae7-bef5cd1cc5a7",
+    "timestamp": "2026-03-13 18:40:46",
     "animal_class": "person",
-    "yolo_confidence": 0.9198,
+    "yolo_confidence": 0.8999,
+    "injury_probability": 0.45,
+    "bounding_box": [
+      62,
+      2,
+      360,
+      638
+    ],
+    "evidence_path": "/static/uploads/-original-imah4xajzey4nxzn_0675adc2-efcb-4f15-bae7-bef5cd1cc5a7.webp",
+    "severity": "low",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 10.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "bc041fad-ded6-4746-978b-a9952506ee29",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "a26a58a5-32a5-4769-86dc-f3f8879b9500",
+    "timestamp": "2026-03-13 19:07:15",
+    "animal_class": "giraffe",
+    "yolo_confidence": 0.8295,
+    "injury_probability": 0.3,
+    "bounding_box": [
+      1167,
+      489,
+      1602,
+      2981
+    ],
+    "evidence_path": "/static/uploads/pexels-pixabay-34098_a26a58a5-32a5-4769-86dc-f3f8879b9500.jpg",
+    "severity": "low",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 10.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "8064fe8e-682e-4782-a545-4ef31d7a9a99",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "91b3a219-73ff-41c3-8f5e-aa9608daef9f",
+    "timestamp": "2026-03-13 19:12:45",
+    "animal_class": "cow",
+    "yolo_confidence": 0.8997,
+    "injury_probability": 0.2,
+    "bounding_box": [
+      242,
+      98,
+      1085,
+      662
+    ],
+    "evidence_path": "/static/uploads/Cow_female_black_white_91b3a219-73ff-41c3-8f5e-aa9608daef9f.jpg",
+    "severity": "low",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 10.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "1ff16caf-b6e9-48ef-8a52-fac8611407fd",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "73b31fd2-86d5-4c63-ab82-a4139bb1b519",
+    "timestamp": "2026-03-13 19:14:55",
+    "animal_class": "dog",
+    "yolo_confidence": 0.9368,
+    "injury_probability": 0.15,
+    "bounding_box": [
+      291,
+      19,
+      524,
+      324
+    ],
+    "evidence_path": "/static/uploads/dog-cat-sitting-calmly-together-600nw-2550151723_73b31fd2-86d5-4c63-ab82-a4139bb1b519.webp",
+    "severity": "low",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 10.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "d36713f8-0f5a-4253-becb-64a92dc9680c",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "5e39b62f-eee6-406d-8a17-c223ee5b905e",
+    "timestamp": "2026-03-13 19:48:09",
+    "animal_class": "bird",
+    "yolo_confidence": 0.7733,
+    "injury_probability": 0.75,
+    "bounding_box": [
+      69,
+      230,
+      1214,
+      653
+    ],
+    "evidence_path": "/static/uploads/dead-juvenile-bird-bleeding-from-a-wounded-head-killed-after-accidentally-C42N7X_5e39b62f-eee6-406d-8a17-c223ee5b905e.jpg",
+    "severity": "critical",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 11.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "71babb57-460f-4ad7-a81c-d0fc3aca2210",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "4d7aa226-fc16-4fc7-8e12-70757ea4b65c",
+    "timestamp": "2026-03-13 19:49:17",
+    "animal_class": "giraffe",
+    "yolo_confidence": 0.8526,
+    "injury_probability": 0.95,
+    "bounding_box": [
+      497,
+      10,
+      1406,
+      859
+    ],
+    "evidence_path": "/static/uploads/graffie_4d7aa226-fc16-4fc7-8e12-70757ea4b65c.jpg",
+    "severity": "critical",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 11.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "6755a6b2-8089-4497-8e69-a4fd95506fcc",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "24a294bb-4ec4-404d-bc57-0bf4310ff695",
+    "timestamp": "2026-03-13 19:49:38",
+    "animal_class": "dog",
+    "yolo_confidence": 0.777,
+    "injury_probability": 0.75,
+    "bounding_box": [
+      135,
+      2,
+      1270,
+      716
+    ],
+    "evidence_path": "/static/uploads/maxresdefault_24a294bb-4ec4-404d-bc57-0bf4310ff695.jpg",
+    "severity": "critical",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 11.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "abe02694-20f4-4b58-af70-517f2539694e",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "29a8184d-bf4c-453e-8f0a-9217a8154585",
+    "timestamp": "2026-03-13 19:49:55",
+    "animal_class": "person",
+    "yolo_confidence": 0.8817,
+    "injury_probability": 0.75,
+    "bounding_box": [
+      227,
+      1,
+      695,
+      928
+    ],
+    "evidence_path": "/static/uploads/tiger-696x928_29a8184d-bf4c-453e-8f0a-9217a8154585.webp",
+    "severity": "critical",
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 11.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "143656b5-1310-4ba8-837b-b39e618b17c1",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "28415dff-c3c9-4a20-a538-d0f95c439e28",
+    "timestamp": "2026-03-13 19:50:07",
+    "animal_class": "elephant",
+    "yolo_confidence": 0.8961,
     "injury_probability": 0.0,
     "bounding_box": [
-      140,
-      74,
-      837,
-      772
+      72,
+      49,
+      792,
+      647
     ],
-    "evidence_path": "/static/uploads/WhatsApp_Image_2026-02-02_at_11.57.06_PM_1_0679eed1-0e51-4db0-b8aa-dfa649f92263.jpeg",
+    "evidence_path": "/static/uploads/elephant-1024x691_28415dff-c3c9-4a20-a538-d0f95c439e28.jpg",
     "severity": "low",
-    "status": "active"
+    "status": "active",
+    "latitude": 8.695493,
+    "longitude": 77.706774,
+    "location_accuracy": 11.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "0e2272aa-5194-4ec4-a403-7e8446b6c0e8",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "ba1a932d-d963-493b-8014-b6370913c6ed",
+    "timestamp": "2026-03-13 19:50:51",
+    "animal_class": "giraffe",
+    "yolo_confidence": 0.8295,
+    "injury_probability": 0.3,
+    "bounding_box": [
+      1167,
+      489,
+      1602,
+      2981
+    ],
+    "evidence_path": "/static/uploads/pexels-pixabay-34098_ba1a932d-d963-493b-8014-b6370913c6ed.jpg",
+    "severity": "medium",
+    "status": "active",
+    "latitude": 8.695487,
+    "longitude": 77.70678,
+    "location_accuracy": 10.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "dca47dcf-20df-4026-8c6d-d85004592e61",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "56ada80e-6d95-4d79-9a16-ea7d41d57cab",
+    "timestamp": "2026-03-15 23:53:56",
+    "animal_class": "bird",
+    "yolo_confidence": 0.8217,
+    "injury_probability": 0.2,
+    "bounding_box": [
+      2083,
+      159,
+      3823,
+      3456
+    ],
+    "evidence_path": "/static/uploads/Birdpic_56ada80e-6d95-4d79-9a16-ea7d41d57cab.jpg",
+    "severity": "low",
+    "status": "active",
+    "latitude": 8.695294,
+    "longitude": 77.706833,
+    "location_accuracy": 241.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "93ac10d1-39a9-4c6f-949f-656c92cdcf57",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "a8430669-4669-4632-a888-0fd0b0f80db8",
+    "timestamp": "2026-03-15 23:54:09",
+    "animal_class": "cat",
+    "yolo_confidence": 0.8871,
+    "injury_probability": 0.15,
+    "bounding_box": [
+      18,
+      50,
+      654,
+      639
+    ],
+    "evidence_path": "/static/uploads/cut_cat_serhio_02-1813x1811-720x719_a8430669-4669-4632-a888-0fd0b0f80db8.jpg",
+    "severity": "low",
+    "status": "active",
+    "latitude": 8.695294,
+    "longitude": 77.706833,
+    "location_accuracy": 241.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "1899718c-1a6e-4a75-b80c-221707dd4e26",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "007e6801-6dab-4d10-9d39-8fefd988f816",
+    "timestamp": "2026-03-15 23:54:19",
+    "animal_class": "bird",
+    "yolo_confidence": 0.7733,
+    "injury_probability": 0.75,
+    "bounding_box": [
+      69,
+      230,
+      1214,
+      653
+    ],
+    "evidence_path": "/static/uploads/dead-juvenile-bird-bleeding-from-a-wounded-head-killed-after-accidentally-C42N7X_007e6801-6dab-4d10-9d39-8fefd988f816.jpg",
+    "severity": "critical",
+    "status": "active",
+    "latitude": 8.695294,
+    "longitude": 77.706833,
+    "location_accuracy": 241.0,
+    "location_source": "browser_gps"
+  },
+  {
+    "alert_id": "63e0a304-3699-4571-b147-04237d240f20",
+    "alert_type": "Possible Wildlife Injury",
+    "input_mode": "image",
+    "camera_id": "8c01bd22-1b40-432b-85c5-02bf878119d8",
+    "timestamp": "2026-03-15 23:55:58",
+    "animal_class": "bird",
+    "yolo_confidence": 0.8529,
+    "injury_probability": 0.0,
+    "bounding_box": [
+      142,
+      123,
+      631,
+      485
+    ],
+    "evidence_path": "/static/uploads/blue-peafowl-tail-Indian-peacock-courtship-displays_8c01bd22-1b40-432b-85c5-02bf878119d8.webp",
+    "severity": "low",
+    "status": "active",
+    "latitude": 8.695487,
+    "longitude": 77.706793,
+    "location_accuracy": 11.0,
+    "location_source": "browser_gps"
   }
 ]

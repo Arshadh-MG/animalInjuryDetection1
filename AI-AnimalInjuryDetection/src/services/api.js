@@ -37,9 +37,16 @@ export async function unrecoverAlert(alertId) {
   return ok(http.post(`/api/alerts/${alertId}/unrecover`));
 }
 
-export async function uploadImage(file) {
+export async function uploadImage(file, meta = {}) {
   const formData = new FormData();
   formData.append("file", file);
+  if (meta && meta.latitude != null && meta.longitude != null) {
+    formData.append("latitude", meta.latitude);
+    formData.append("longitude", meta.longitude);
+    if (meta.location_accuracy != null) formData.append("location_accuracy", meta.location_accuracy);
+    if (meta.location_source) formData.append("location_source", meta.location_source);
+    if (meta.location_label) formData.append("location_label", meta.location_label);
+  }
   return ok(http.post("/image-upload", formData));
 }
 
